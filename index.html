@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Moch. Teguh Agus Firmansyah</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-text" data-i18n="nav_logo">Portofolio</span><span>.</span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active-link" data-i18n="nav_home">Beranda</a>
+          </li>
+
+          <li class="nav__item">
+            <a href="#about" class="nav__link" data-i18n="nav_about">Tentang</a>
+          </li>
+
+          <li class="nav__item">
+            <a href="#projects" class="nav__link" data-i18n="nav_projects">Proyek</a>
+          </li>
+
+          <li class="nav__item">
+            <a href="#certificates" class="nav__link" data-i18n="nav_certs">Sertifikat</a>
+          </li>
+
+          <li class="nav__item">
+            <a href="#contact" class="nav__link" data-i18n="nav_contact">Kontak</a>
+          </li>
+        </ul>
+
+        <div class="nav__close" id="nav-close">
+          <i class="ri-close-line"></i>
+        </div>
+      </div>
+
+      <div class="nav__actions">
+        <button type="button" class="lang-toggle" id="lang-button" title="Change Language" data-i18n-title="lang_title">
+          <i class="ri-translate-2"></i>
+          <span id="lang-label">EN</span>
+        </button>
+
+        <i class="ri-moon-line change-theme" id="theme-button" title="Ubah Tema" data-i18n-title="theme_title"></i>
+
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="ri-menu-4-line"></i>
+        </div>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="main">
+
+    <!-- ================= HOME ================= -->
+    <section class="home section" id="home">
+      <div class="home__container container grid">
+
+        <div class="home__content">
+          <span class="home__subtitle" data-i18n="home_hello">Halo, Saya</span>
+
+          <h1 class="home__title">Moch. Teguh Agus Firmansyah</h1>
+
+          <h3 class="home__education">
+            Software Engineer Student & Design Student
+          </h3>
+
+          <p class="home__description" data-i18n="home_desc">
+            Mau membuat atau membangun system digital? Kamu datang di website yang tempat, karena saya adalah seorang software engineer yang bisa membantu anda membuat sebuah system digital.
+          </p>
+
+          <div class="home__buttons">
+            <a href="#contact" class="button">
+              <span data-i18n="btn_contact">Hubungi Saya</span>
+              <i class="ri-send-plane-line"></i>
+            </a>
+
+            <a href="cv/CV-Moch-Teguh-Agus-Firmansyah.pdf" download class="button button--ghost" id="download-cv">
+              <span data-i18n="btn_cv">Download CV</span>
+              <i class="ri-download-line"></i>
+            </a>
+          </div>
+
+          <div class="home__social">
+            <a href="https://www.linkedin.com/in/teguh-firmansyah-125311453?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="home__social-link" aria-label="LinkedIn">
+              <i class="ri-linkedin-box-line"></i>
+            </a>
+
+            <a href="https://github.com/firmansyah01dev" target="_blank" class="home__social-link" aria-label="GitHub">
+              <i class="ri-github-line"></i>
+            </a>
+
+            <a href="https://www.instagram.com/firmansyah__oke?fqnt=N21semVrYXJ4cnV4" target="_blank" class="home__social-link" aria-label="Instagram">
+              <i class="ri-instagram-line"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="home__image-wrapper">
+          <div class="home__blob">
+            <img
+              src="assets/images/foto formal.jpeg"
+              alt="Foto Profil"
+              data-i18n-alt="photo_alt"
+              id="profile-img"
+            >
+          </div>
+
+          <label for="upload-profile" class="edit-photo-badge" title="Ganti Foto Profil" data-i18n-title="photo_change">
+            <i class="ri-camera-line"></i>
+          </label>
+
+          <input type="file" id="upload-profile" accept="image/*" hidden>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about section" id="about">
+      <div class="container">
+
+        <span class="section__subtitle" data-i18n="about_sub">Perkenalan</span>
+        <h2 class="section__title" data-i18n="about_title">Tentang Saya</h2>
+
+        <div class="about__container grid">
+
+          <div class="about__data">
+            <p class="about__description" data-i18n="about_desc">
+              Saya adalah seorang software engineer student yang sekarang sedang menempuh pendidikan di SMK Krian 1 dengan jurusan Rekayasa Pereangkat Lunak atau bisa di sebut Software Engineer.
+            </p>
+
+            <div class="about__info">
+
+              <div class="about__box">
+                <i class="ri-award-line about__icon"></i>
+                <h3 class="about__title" data-i18n="exp_title">Pengalaman</h3>
+                <span class="about__subtitle" data-i18n="exp_val">Belum ada</span>
+              </div>
+
+              <div class="about__box">
+                <i class="ri-briefcase-4-line about__icon"></i>
+                <h3 class="about__title" data-i18n="done_title">Selesai</h3>
+                <span class="about__subtitle" data-i18n="done_val">3-6 Proyek</span>
+              </div>
+
+              <div class="about__box">
+                <i class="ri-verified-badge-line about__icon"></i>
+                <h3 class="about__title" data-i18n="certif_title">Sertifikasi</h3>
+                <span class="about__subtitle" data-i18n="certif_val">2-4 Sertifikat</span>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="skills__box">
+            <h3 class="skills__title" data-i18n="skills_title">Keahlian Utama</h3>
+
+            <div class="skills__list">
+
+              <div class="skill__item">
+                <div class="skill__header">
+                  <span data-i18n="skill_1">HTML, CSS & JavaScript Dasar</span>
+                  <span>47%</span>
+                </div>
+
+                <div class="skill__bar">
+                  <span class="skill__percentage" style="width: 47%;"></span>
+                </div>
+              </div>
+
+              <div class="skill__item">
+                <div class="skill__header">
+                  <span>Python & Gradio</span>
+                  <span>58%</span>
+                </div>
+
+                <div class="skill__bar">
+                  <span class="skill__percentage" style="width: 58%;"></span>
+                </div>
+              </div>
+
+              <div class="skill__item">
+                <div class="skill__header">
+                  <span data-i18n="skill_3">C++ Dasar</span>
+                  <span>43%</span>
+                </div>
+
+                <div class="skill__bar">
+                  <span class="skill__percentage" style="width: 43%;"></span>
+                </div>
+              </div>
+
+              <div class="skill__item">
+                <div class="skill__header">
+                  <span data-i18n="skill_4">Java Dasar</span>
+                  <span>70%</span>
+                </div>
+
+                <div class="skill__bar">
+                  <span class="skill__percentage" style="width: 70%;"></span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+
+        <span class="section__subtitle" data-i18n="proj_sub">Karya Terbaru</span>
+        <h2 class="section__title" data-i18n="proj_title">Portofolio Proyek</h2>
+
+        <div class="section__controls">
+
+          <div class="filters">
+            <button class="filter__btn active-filter" data-filter="all" data-i18n="filter_all">Semua</button>
+            <button class="filter__btn" data-filter="web" data-i18n="filter_web">Website</button>
+            <button class="filter__btn" data-filter="uiux" data-i18n="filter_cashier">Kasir Sederhana</button>
+            <button class="filter__btn" data-filter="mobile" data-i18n="filter_game">Game Dengan Ai</button>
+          </div>
+
+          <button class="button button--small" id="open-project-modal">
+            <i class="ri-add-line"></i>
+            <span data-i18n="add_proj">Tambah Foto Proyek</span>
+          </button>
+
+        </div>
+
+        <div class="projects__container grid" id="projects-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="project__card" data-category="web">
+            <div class="project__img-box">
+              <img
+                src="assets/images/Project 1.jpg"
+                alt="Portofolio Software Engineer."
+                data-i18n-alt="p1_alt"
+                class="project__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Perbesar Foto" data-i18n-title="enlarge_title">
+                  <i class="ri-zoom-in-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="project__content">
+              <span class="project__category" data-i18n="p1_cat">Website</span>
+              <h3 class="project__title" data-i18n="p1_title">Portofolio Pribadi</h3>
+
+              <p class="project__desc" data-i18n="p1_desc">
+                Halaman website dengan segala informasi untuk pekerjaan seperti soft skill, hard skill, dan media sosial.
+              </p>
+
+              <a href="#" class="project__link">
+                <span data-i18n="detail">Detail Proyek</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 2 -->
+          <article class="project__card" data-category="uiux">
+            <div class="project__img-box">
+              <img
+                src="assets/images/Project 2.jpg"
+                alt="System Kasir Sederhana."
+                data-i18n-alt="p2_alt"
+                class="project__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Perbesar Foto" data-i18n-title="enlarge_title">
+                  <i class="ri-zoom-in-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="project__content">
+              <span class="project__category" data-i18n="p2_cat">Code Sederhana</span>
+              <h3 class="project__title" data-i18n="p2_title">System Kasir Sederhana</h3>
+
+              <p class="project__desc" data-i18n="p2_desc">
+                Merancang dan membuat system kasir sederhana yang mampu menampilkan menu dan harga, lalu juga mampu menampilkan struk pembelian.
+              </p>
+
+              <a href="#" class="project__link">
+                <span data-i18n="detail">Detail Proyek</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+            </div>
+          </article>
+
+
+          <!-- PROJECT 3 -->
+          <article class="project__card" data-category="mobile">
+            <div class="project__img-box">
+              <img
+                src="assets/images/Project 3.png"
+                alt="Website Batu Kertas Gunting Dengan Ai."
+                data-i18n-alt="p3_alt"
+                class="project__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Perbesar Foto" data-i18n-title="enlarge_title">
+                  <i class="ri-zoom-in-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="project__content">
+              <span class="project__category" data-i18n="p3_cat">Ai</span>
+              <h3 class="project__title" data-i18n="p3_title">Website Game Melawan Ai</h3>
+
+              <p class="project__desc" data-i18n="p3_desc">
+                Website yang di rancang dengan system ai untuk bertarung melawan pengguna dalam batu kertas gunting.
+              </p>
+
+              <a href="#" class="project__link">
+                <span data-i18n="detail">Detail Proyek</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section class="certificates section" id="certificates">
+      <div class="container">
+
+        <span class="section__subtitle" data-i18n="cert_sub">Pencapaian & Lisensi</span>
+        <h2 class="section__title" data-i18n="cert_gallery">Galeri Sertifikat</h2>
+
+        <div class="section__controls" style="justify-content: flex-end;">
+          <button class="button button--small" id="open-cert-modal">
+            <i class="ri-upload-cloud-2-line"></i>
+            <span data-i18n="add_cert">Tambah Foto Sertifikat</span>
+          </button>
+        </div>
+
+        <div class="certificates__container grid" id="certificates-grid">
+
+          <!-- CERTIFICATE 1 -->
+          <article class="cert__card">
+            <div class="cert__img-box">
+              <img
+                src="assets/images/Sertifikat 1.jpg"
+                alt="Sertifikat Pengetahuan Ai Dasar."
+                data-i18n-alt="c1_alt"
+                class="cert__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Lihat Sertifikat" data-i18n-title="view_cert">
+                  <i class="ri-fullscreen-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="cert__content">
+              <span class="cert__issuer">Dicoding Indonesia • 2026</span>
+              <h3 class="cert__title" data-i18n="c1_title">Cara Kerja dan System Ai Dasar.</h3>
+            </div>
+          </article>
+
+
+          <!-- CERTIFICATE 2 -->
+          <article class="cert__card">
+            <div class="cert__img-box">
+              <img
+                src="assets/images/Sertifikat 2.jpg"
+                alt="Sertifikat Css Dasar"
+                data-i18n-alt="c2_alt"
+                class="cert__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Lihat Sertifikat" data-i18n-title="view_cert">
+                  <i class="ri-fullscreen-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="cert__content">
+              <span class="cert__issuer">SoloLearn • 2026</span>
+              <h3 class="cert__title" data-i18n="c2_title">Dasar Dasar CSS Untuk Memperindah.</h3>
+            </div>
+          </article>
+
+
+          <!-- CERTIFICATE 3 -->
+          <article class="cert__card">
+            <div class="cert__img-box">
+              <img
+                src="assets/images/Sertifikat 3.jpg"
+                alt="Sertifikat Html5 Dasar."
+                data-i18n-alt="c3_alt"
+                class="cert__img"
+              >
+
+              <div class="project__overlay">
+                <button class="icon-btn view-lightbox" title="Lihat Sertifikat" data-i18n-title="view_cert">
+                  <i class="ri-fullscreen-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="cert__content">
+              <span class="cert__issuer">SoloLearn • 2026</span>
+              <h3 class="cert__title" data-i18n="c3_title">Dasar dasar html dari awal sampai akhir.</h3>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+
+        <span class="section__subtitle" data-i18n="contact_sub">Terhubung Dengan Saya</span>
+        <h2 class="section__title" data-i18n="contact_title">Informasi Kontak</h2>
+
+        <div class="contact__container grid">
+
+          <div class="contact__info-group">
+
+            <!-- EMAIL -->
+            <div class="contact__card">
+              <div class="contact__card-icon">
+                <i class="ri-mail-send-line"></i>
+              </div>
+
+              <div class="contact__card-data">
+                <h3 class="contact__card-title" data-i18n="email_title">Alamat Email</h3>
+
+                <span class="contact__card-info" id="email-text">
+                  mochteguhagusfirmansyah@gmail.com
+                </span>
+
+                <div class="contact__card-actions">
+                  <a href="mailto:mochteguhagusfirmansyah@gmail.com" class="contact__button">
+                    <span data-i18n="send_email">Kirim Email</span>
+                    <i class="ri-arrow-right-line"></i>
+                  </a>
+
+                  <button class="copy-btn" data-copy="mochteguhagusfirmansyah@gmail.com" title="Salin Email" data-i18n-title="copy_email_title">
+                    <i class="ri-file-copy-line"></i>
+                    <span data-i18n="copy">Salin</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- ADDRESS -->
+            <div class="contact__card">
+              <div class="contact__card-icon">
+                <i class="ri-map-pin-2-line"></i>
+              </div>
+
+              <div class="contact__card-data">
+                <h3 class="contact__card-title" data-i18n="address_title">Alamat Rumah</h3>
+
+                <span class="contact__card-info" data-i18n="address_val">
+                  Kec. Prambon,Kab. Sidoarjo ,
+                  Jawa Timur 61264
+                </span>
+
+                <div class="contact__card-actions">
+                  <a href="https://maps.app.goo.gl/n1gwugFXjUAjQetb9" target="_blank" class="contact__button">
+                    <span data-i18n="open_maps">Buka di Google Maps</span>
+                    <i class="ri-external-link-line"></i>
+                  </a>
+
+                  <button
+                    class="copy-btn"
+                    data-copy="Jl. Pandanaran No. 45, Kel. Mugassari, Kec. Semarang Selatan, Kota Semarang, Jawa Tengah 50249"
+                    title="Salin Alamat"
+                    data-i18n-title="copy_addr_title"
+                  >
+                    <i class="ri-file-copy-line"></i>
+                    <span data-i18n="copy">Salin</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+            <div class="contact__card contact__social-card">
+              <h3 class="contact__card-title" style="margin-bottom: 1rem;" data-i18n="social_title">
+                Media Sosial & Jaringan
+              </h3>
+
+              <div class="social__grid">
+
+                <a href="https://wa.me/628817037825" target="_blank" class="social__pill">
+                  <i class="ri-whatsapp-line"></i>
+                  WhatsApp
+                </a>
+
+                <a href="https://www.linkedin.com/in/teguh-firmansyah-125311453?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social__pill">
+                  <i class="ri-linkedin-fill"></i>
+                  LinkedIn
+                </a>
+
+                <a href="https://github.com/firmansyah01dev" target="_blank" class="social__pill">
+                  <i class="ri-github-fill"></i>
+                  GitHub
+                </a>
+
+                <a href="https://www.instagram.com/firmansyah__oke?fqnt=N21semVrYXJ4cnV4" target="_blank" class="social__pill">
+                  <i class="ri-instagram-line"></i>
+                  Instagram
+                </a>
+
+                <a href="https://x.com/MochTeguhFirman" target="_blank" class="social__pill">
+                  <i class="ri-twitter-x-line"></i>
+                  X / Twitter
+                </a>
+
+                <a href="https://t.me/628817037825" target="_blank" class="social__pill">
+                  <i class="ri-telegram-line"></i>
+                  Telegram
+                </a>
+
+              </div>
+            </div>
+
+          </div>
+
+
+          <!-- CONTACT FORM -->
+          <form class="contact__form" id="contact-form">
+
+            <h3 class="contact__form-title" data-i18n="form_title">
+              Kirim Pesan Langsung
+            </h3>
+
+            <div class="contact__form-div">
+              <label for="name" class="contact__form-tag" data-i18n="f_name">
+                Nama Lengkap
+              </label>
+
+              <input
+                type="text"
+                id="name"
+                placeholder="Masukkan nama Anda"
+                data-i18n-placeholder="ph_name"
+                class="contact__form-input"
+                required
+              >
+            </div>
+
+            <div class="contact__form-div">
+              <label for="email" class="contact__form-tag" data-i18n="f_email">
+                Email Anda
+              </label>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="nama@domain.com"
+                data-i18n-placeholder="ph_email"
+                class="contact__form-input"
+                required
+              >
+            </div>
+
+            <div class="contact__form-div">
+              <label for="subject" class="contact__form-tag" data-i18n="f_subject">
+                Subjek
+              </label>
+
+              <input
+                type="text"
+                id="subject"
+                placeholder="Tawaran proyek / kolaborasi"
+                data-i18n-placeholder="ph_subject"
+                class="contact__form-input"
+                required
+              >
+            </div>
+
+            <div class="contact__form-div contact__form-area">
+              <label for="message" class="contact__form-tag" data-i18n="f_message">
+                Pesan
+              </label>
+
+              <textarea
+                id="message"
+                cols="30"
+                rows="5"
+                placeholder="Tuliskan detail pesan Anda..."
+                data-i18n-placeholder="ph_message"
+                class="contact__form-input"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="button contact__submit">
+              <span data-i18n="send_msg">Kirim Pesan</span>
+              <i class="ri-send-plane-fill"></i>
+            </button>
+
+            <p class="form__status" id="form-status"></p>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__container container">
+
+      <h2 class="footer__title">Moch Teguh Agus Firmansyah</h2>
+
+      <ul class="footer__list">
+        <li><a href="#about" class="footer__link" data-i18n="nav_about">Tentang</a></li>
+        <li><a href="#projects" class="footer__link" data-i18n="nav_projects">Proyek</a></li>
+        <li><a href="#certificates" class="footer__link" data-i18n="nav_certs">Sertifikat</a></li>
+        <li><a href="#contact" class="footer__link" data-i18n="nav_contact">Kontak</a></li>
+      </ul>
+
+      <span class="footer__copy" data-i18n="footer_copy">
+        © 2026 Moch Teguh Agus Firmansyah. Hak Cipta Dilindungi.
+      </span>
+
+    </div>
+  </footer>
+
+
+  <!-- ================= MODAL TAMBAH PROYEK ================= -->
+  <div class="modal" id="project-modal">
+    <div class="modal__content">
+
+      <div class="modal__header">
+        <h3 data-i18n="m_proj_title">Tambah Foto Proyek Baru</h3>
+
+        <i class="ri-close-line modal__close" data-close="project-modal"></i>
+      </div>
+
+      <form id="add-project-form">
+
+        <div class="modal__field">
+          <label for="proj-title" data-i18n="m_proj_name">Judul Proyek</label>
+
+          <input
+            type="text"
+            id="proj-title"
+            placeholder="Contoh: Website Company Profile"
+            data-i18n-placeholder="m_proj_ph"
+            required
+          >
+        </div>
+
+        <div class="modal__field">
+          <label for="proj-cat" data-i18n="m_cat">Kategori</label>
+
+          <select id="proj-cat">
+            <option value="web">Web App</option>
+            <option value="uiux">UI/UX</option>
+            <option value="mobile">Mobile</option>
+          </select>
+        </div>
+
+        <div class="modal__field">
+          <label for="proj-desc" data-i18n="m_desc">Deskripsi Singkat</label>
+
+          <textarea
+            id="proj-desc"
+            rows="3"
+            placeholder="Jelaskan fitur utama proyek..."
+            data-i18n-placeholder="m_desc_ph"
+            required
+          ></textarea>
+        </div>
+
+        <div class="modal__field">
+          <label for="proj-img-file" data-i18n="m_proj_file">Pilih Foto Proyek</label>
+
+          <input
+            type="file"
+            id="proj-img-file"
+            accept="image/*"
+            required
+          >
+        </div>
+
+        <button type="submit" class="button modal__submit" data-i18n="m_proj_save">
+          Simpan ke Galeri
+        </button>
+
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ================= MODAL TAMBAH SERTIFIKAT ================= -->
+  <div class="modal" id="cert-modal">
+    <div class="modal__content">
+
+      <div class="modal__header">
+        <h3 data-i18n="m_cert_title">Tambah Foto Sertifikat Baru</h3>
+
+        <i class="ri-close-line modal__close" data-close="cert-modal"></i>
+      </div>
+
+      <form id="add-cert-form">
+
+        <div class="modal__field">
+          <label for="cert-title" data-i18n="m_cert_name">Nama Sertifikat</label>
+
+          <input
+            type="text"
+            id="cert-title"
+            placeholder="Contoh: AWS Cloud Practitioner"
+            data-i18n-placeholder="m_cert_ph"
+            required
+          >
+        </div>
+
+        <div class="modal__field">
+          <label for="cert-issuer" data-i18n="m_cert_issuer">Penerbit & Tahun</label>
+
+          <input
+            type="text"
+            id="cert-issuer"
+            placeholder="Contoh: Amazon Web Services • 2026"
+            data-i18n-placeholder="m_cert_issuer_ph"
+            required
+          >
+        </div>
+
+        <div class="modal__field">
+          <label for="cert-img-file" data-i18n="m_cert_file">Pilih Foto Sertifikat</label>
+
+          <input
+            type="file"
+            id="cert-img-file"
+            accept="image/*"
+            required
+          >
+        </div>
+
+        <button type="submit" class="button modal__submit" data-i18n="m_cert_save">
+          Simpan Sertifikat
+        </button>
+
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox">
+
+    <span class="lightbox__close" id="lightbox-close">
+      <i class="ri-close-line"></i>
+    </span>
+
+    <img src="" alt="Preview" class="lightbox__img" id="lightbox-img">
+
+    <p class="lightbox__caption" id="lightbox-caption"></p>
+
+  </div>
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script src="script.js"></script>
+
+</body>
+</html>
